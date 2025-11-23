@@ -1,0 +1,10 @@
+body { margin:0; padding:0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: url('../images/ravana-mandodari.jpg') no-repeat center center fixed; background-size: cover; } 
+.container { max-width:600px; margin:50px auto; text-align:center; background: rgba(255,255,255,0.85); padding:30px; border-radius:10px; box-shadow:0 0 15px rgba(0,0,0,0.2); } 
+h1 { color:#333; margin-bottom:20px; } 
+.btn { display:inline-block; padding:10px 20px; background:#007bff; color:#fff; text-decoration:none; border-radius:5px; transition:0.3s; } 
+.btn:hover { background:#0056b3; } 
+.chat-container { max-width:700px; margin:30px auto; background: rgba(255,255,255,0.85); padding:20px; border-radius:10px; box-shadow:0 0 15px rgba(0,0,0,0.2); } 
+.chat-box { border:1px solid #ccc; height:350px; overflow:auto; padding:15px; margin-bottom:10px; background: rgba(249,249,249,0.9); border-radius:5px;} 
+.input-name, .input-msg { padding:10px; margin-right:5px; border-radius:5px; border:1px solid #ccc; } 
+button { padding:10px 20px; border:none; border-radius:5px; background:#28a745; color:#fff; cursor:pointer; } 
+button:hover { background:#218838; } 
